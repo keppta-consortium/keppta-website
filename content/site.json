@@ -2,7 +2,9 @@
   "brand": "KePPTA",
   "tagline": "Keeping Pets & People Together Alliance",
   "logo": "media/logo.png",
+  "favicon": "media/logo.png",
   "hero": {
+    "eyebrow": "Driving Change to Keep Pets and People Together.",
     "title": "No one should have to choose between a safe place to stay and their pet.",
     "intro": "Pets provide companionship, comfort and stability during some of life's most challenging times. The Keeping Pets & People Together Alliance brings together organisations from across the UK to improve access to pet-inclusive accommodation and services, advocating for people not to be forced to choose between a safe place to stay and their pet. ",
     "images": [
@@ -18,30 +20,22 @@
         "image": "media/whatsapp-image-2026-11-25-at-212034.jpeg",
         "imageAlt": "winnie-outside"
       }
-    ],
-    "eyebrow": "Driving Change to Keep Pets and People Together."
+    ]
   },
   "about": {
     "intro": "KePPTA brings together organisations from across the UK to make homelessness services and accommodation more welcoming to people with pets.",
     "history": [
       "Pets play an important role in many people's lives, providing companionship, comfort and emotional support. Yet a lack of pet-inclusive accommodation can mean people must choose between housing and their pet.",
-      "In response to this issue, the IMPACT Facilitator Project \"Raising Awareness and Driving Improvements in Pet-Inclusive Homelessness Accommodation\" aimed to raise awareness of this issue and support positive change. This work brought together partners from Street Paws, Street Vet, Dogs Trust (Together Through Homelessness), Vets in the Community and Newcastle University. ",
+      "In response to this issue, the IMPACT Facilitator Project \"Raising Awareness and Driving Improvements in Pet-Inclusive Homelessness Accommodation\" aimed to raise awareness of this issue and support positive change. This work brought together partners from Street Paws, StreetVet, Dogs Trust (Together Through Homelessness), Vets in the Community and Newcastle University. ",
       "Although the project has now ended, the organisations involved saw the value of working together to provide a stronger collective voice to influence change rather than just individually. They decided to continue their partnership as the Alliance, bringing these organisations together with a shared goal of improving access to pet-inclusive services and accommodation."
     ],
     "vision": [
       "We are working towards a future where people are not forced to choose between accessing accommodation or services and keeping their pet.",
       "The Alliance brings organisations together to share learning, promote good practice, and influence policy to increase the availability of pet-inclusive services and accommodation. "
     ],
-    "videoLabel": "Watch our video",
-    "videoUrl": "https://youtu.be/Ns7kCIZjhkI"
+    "videoUrl": "https://youtu.be/Ns7kCIZjhkI",
+    "videoLabel": "Watch our video"
   },
-  "collaborators": [
-    {
-      "name": "IMPACT",
-      "description": "IMPACT continues to support the consortium through its National Embedding Team. Marivjena Menka, National Embedding Manager at IMPACT, works closely with members to support the  development of the alliance , facilitate collaboration, identify opportunities for change, share learning and evidence, and support efforts to influence policy and practice.",
-      "url": "https://impact.bham.ac.uk/"
-    }
-  ],
   "members": [
     {
       "name": "Street Paws",
@@ -52,7 +46,7 @@
       "url": "https://streetpaws.org.uk/"
     },
     {
-      "name": "Street Vet",
+      "name": "StreetVet",
       "initials": "SV",
       "image": "media/streetvet.png",
       "imageAlt": "Street Vet member image",
@@ -84,6 +78,13 @@
       "url": "https://www.ncl.ac.uk/"
     }
   ],
+  "collaborators": [
+    {
+      "name": "IMPACT",
+      "description": "IMPACT continues to support the consortium through its National Embedding Team. Marivjena Menka, National Embedding Manager at IMPACT, works closely with members to support the  development of the alliance , facilitate collaboration, identify opportunities for change, share learning and evidence, and support efforts to influence policy and practice.",
+      "url": "https://impact.bham.ac.uk/"
+    }
+  ],
   "why": {
     "petsTitle": "The role of pets",
     "pets": "For people experiencing homelessness, a pet is often much more than an animal. Pets can provide friendship, comfort, support and a sense of family during difficult times.",
@@ -113,7 +114,8 @@
       },
       {
         "type": "Case studies",
-        "title": "Case studies"
+        "title": "Case studies",
+        "links": []
       }
     ]
   },
@@ -151,7 +153,6 @@
       }
     ]
   },
-  "favicon": "media/logo.png",
   "theme": {
     "background": "#fffaf2",
     "surface": "#ffffff",
