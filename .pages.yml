@@ -83,6 +83,8 @@ content:
         type: object
         fields:
           - { name: title, label: Campaign title, type: string }
+          - { name: heroImage, label: Hero background image, type: image }
+          - { name: heroImageAlt, label: Hero image description, type: string }
           - { name: intro, label: Introductory statement, type: text }
           - { name: summary, label: What the campaign calls for, type: text }
           - { name: ctaText, label: Petition button text, type: string }
@@ -126,8 +128,6 @@ content:
           - { name: membersTitle, label: Alliance members heading, type: string }
           - { name: mpSupportTitle, label: MP support heading, type: string }
           - { name: mpSupportIntro, label: MP support introduction, type: text }
-          - { name: heroImage, label: Hero background image, type: image }
-          - { name: heroImageAlt, label: Hero image description, type: string }
           - name: mpSupporters
             label: MPs supporting the campaign
             type: object
