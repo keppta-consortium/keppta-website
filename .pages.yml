@@ -78,6 +78,68 @@ content:
           - { name: description, label: Description, type: text }
           - { name: image, label: Image (optional), type: image }
           - { name: url, label: Website address (optional), type: string }
+      - name: campaign
+        label: No One Left Outside campaign
+        type: object
+        fields:
+          - { name: title, label: Campaign title, type: string }
+          - { name: intro, label: Introductory statement, type: text }
+          - { name: summary, label: What the campaign calls for, type: text }
+          - { name: ctaText, label: Petition button text, type: string }
+          - { name: petitionUrl, label: Petition URL, type: string }
+          - { name: aboutTitle, label: About section heading, type: string }
+          - name: aboutParagraphs
+            label: About the campaign paragraphs
+            type: text
+            list: true
+          - { name: briefingTitle, label: Policy briefing section heading, type: string }
+          - { name: briefingIntro, label: Policy briefing introduction, type: text }
+          - name: briefings
+            label: Policy briefings and campaign resources
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - { name: title, label: Resource title, type: string }
+              - { name: description, label: Description, type: text }
+              - { name: file, label: PDF file, type: file, options: { categories: [document], extensions: [pdf] } }
+              - { name: viewText, label: View button text, type: string }
+              - { name: downloadText, label: Download button text, type: string }
+          - { name: caseStudiesTitle, label: Case studies heading, type: string }
+          - { name: caseStudiesIntro, label: Case studies introduction, type: text }
+          - name: caseStudies
+            label: Campaign case studies
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - { name: title, label: Case study title, type: string }
+              - { name: description, label: Description, type: text }
+              - { name: image, label: Image (optional), type: image }
+              - { name: imageAlt, label: Image description, type: string }
+              - { name: linkText, label: Link text (optional), type: string }
+              - { name: linkUrl, label: Link URL (optional), type: string }
+          - { name: membersTitle, label: Alliance members heading, type: string }
+          - { name: mpSupportTitle, label: MP support heading, type: string }
+          - { name: mpSupportIntro, label: MP support introduction, type: text }
+          - name: mpSupporters
+            label: MPs supporting the campaign
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{name}"
+            fields:
+              - { name: name, label: MP name, type: string }
+              - { name: constituency, label: Constituency, type: string }
+              - { name: description, label: Note (optional), type: text }
+              - { name: image, label: Portrait (optional), type: image }
+              - { name: imageAlt, label: Image description, type: string }
+              - { name: url, label: Website or profile link, type: string }
       - name: why
         label: Why this matters
         type: object
