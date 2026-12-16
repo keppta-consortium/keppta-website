@@ -126,6 +126,8 @@ content:
           - { name: membersTitle, label: Alliance members heading, type: string }
           - { name: mpSupportTitle, label: MP support heading, type: string }
           - { name: mpSupportIntro, label: MP support introduction, type: text }
+          - { name: heroImage, label: Hero background image, type: image }
+          - { name: heroImageAlt, label: Hero image description, type: string }
           - name: mpSupporters
             label: MPs supporting the campaign
             type: object
@@ -140,6 +142,25 @@ content:
               - { name: image, label: Portrait (optional), type: image }
               - { name: imageAlt, label: Image description, type: string }
               - { name: url, label: Website or profile link, type: string }
+          - { name: mediaResourcesTitle, label: Media resources heading, type: string }
+          - { name: mediaResourcesIntro, label: Media resources introduction, type: text }
+          - name: mediaResources
+            label: Media resources
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - { name: title, label: Resource title, type: string }
+              - { name: description, label: Description, type: text }
+              - name: links
+                label: Resource links
+                type: object
+                list: true
+                fields:
+                  - { name: text, label: Link text, type: string }
+                  - { name: url, label: Link URL, type: string }
       - name: why
         label: Why this matters
         type: object
