@@ -51,7 +51,7 @@
   <script>
     const byId=id=>document.getElementById(id);
     const addText=(id,value)=>{byId(id).textContent=value||'';};
-    const safeImage=(src,alt,cls)=>{const img=document.createElement('img');img.src=src;img.alt=alt||'';if(cls)img.className=cls;img.loading='lazy';return img;};
+    const safeImage=(src,alt,cls)=>{const img=document.createElement('img');img.src=src?(src.startsWith('/')?src:'/'+src):'';img.alt=alt||'';if(cls)img.className=cls;img.loading='lazy';return img;};
     function makeCard({title,description,image,imageAlt,links=[],kind=''}){const card=document.createElement('article');card.className='card resource-card';if(image)card.append(safeImage(image,imageAlt));if(kind){const label=document.createElement('span');label.className='eyebrow';label.textContent=kind;card.append(label);}const h=document.createElement('h3');h.textContent=title||'';card.append(h);const p=document.createElement('p');p.textContent=description||'';card.append(p);(links||[]).forEach(link=>{if(!link.url)return;const a=document.createElement('a');a.className='resource-link';a.href=link.url;a.textContent=link.text||'Read more';a.target='_blank';a.rel='noopener';card.append(a);});return card;}
     function renderCampaign(data,site){
       const c=data||{};document.title=(c.title||'No One Left Outside')+' | KePPTA Alliance';
