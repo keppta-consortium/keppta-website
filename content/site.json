@@ -167,5 +167,37 @@
     "heroStart": "#ffe4b2",
     "heroMiddle": "#f9c58c",
     "heroEnd": "#f6e7d0"
+  },
+  "campaign": {
+    "title": "NO ONE LEFT OUTSIDE",
+    "intro": "People experiencing homelessness should not have to choose between a safe place to stay and their companion animal. No One Left Outside is a campaign for practical national action so people with pets can access accommodation and support.",
+    "summary": "We are calling on Government to set clear national expectations, improve local reporting, bring sectors together, expand pet-inclusive accommodation pathways, strengthen the evidence, and include pet inclusion in future homelessness strategies.",
+    "ctaText": "SIGN THE PETITION",
+    "petitionUrl": "https://www.change.org/no_one_left_outside",
+    "aboutTitle": "About the campaign",
+    "aboutParagraphs": [
+      "People experiencing homelessness can rely on their companion animals for comfort, routine, security and connection. Yet access to pet-inclusive accommodation and services remains inconsistent across the UK. Some people decline accommodation, wait longer for support or remain sleeping rough because they cannot bring their pet.",
+      "Good pet-inclusive approaches already exist, including pet-friendly temporary accommodation, foster and boarding schemes during treatment or crisis, veterinary outreach, and partnerships between homelessness and animal welfare organisations. Provision still often depends on local leadership, individual providers or charitable support, and there is no consistent national framework to help every area develop these services.",
+      "No One Left Outside calls for coordinated action so that having a pet does not become a barrier to homelessness prevention, emergency accommodation or housing support. The campaign asks Government to publish national guidance within 12 months, improve accountability through annual local reporting, establish a cross-sector taskforce within six months, ensure every local authority area has a pet-inclusive accommodation pathway by 2030, commission national research within 18 months, and embed pet inclusion in future homelessness strategies with annual progress updates.",
+      "Collective action matters because lasting change needs Government, local authorities, housing providers, homelessness organisations, animal welfare groups, veterinary professionals and people with lived experience to work together. Shared standards and accountability can help spread effective practice and improve outcomes for people and animals."
+    ],
+    "briefingTitle": "Policy briefing",
+    "briefingIntro": "Read the KePPTA Alliance policy briefing, No One Left Out: Creating Pet-Inclusive Responses to Homelessness. It explains the barriers people with pets face and sets out six practical recommendations for national guidance, local accountability, cross-sector action, access to accommodation, research and future policy.",
+    "briefings": [
+      {
+        "title": "No One Left Out: Creating Pet-Inclusive Responses to Homelessness",
+        "description": "A policy brief from the KePPTA Alliance setting out the case for pet-inclusive homelessness responses and six recommendations for Government.",
+        "file": "media/no-one-left-out-policy-briefing.pdf",
+        "viewText": "View the full briefing",
+        "downloadText": "Download the PDF"
+      }
+    ],
+    "caseStudiesTitle": "Campaign case studies",
+    "caseStudiesIntro": "Examples of practical work that helps people experiencing homelessness stay with their companion animals. More case studies will be added as they become available.",
+    "caseStudies": [],
+    "membersTitle": "KePPTA Alliance members",
+    "mpSupportTitle": "MP support",
+    "mpSupportIntro": "Members of Parliament who support the No One Left Outside campaign.",
+    "mpSupporters": []
   }
 }
