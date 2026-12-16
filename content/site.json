@@ -187,7 +187,7 @@
       {
         "title": "No One Left Out: Creating Pet-Inclusive Responses to Homelessness",
         "description": "A policy brief from the KePPTA Alliance setting out the case for pet-inclusive homelessness responses and six recommendations for Government.",
-        "file": "media/no-one-left-out-policy-briefing.pdf",
+        "file": "media/no-one-left-outside-policy-briefing.pdf",
         "viewText": "View the full briefing",
         "downloadText": "Download the PDF"
       }
@@ -198,6 +198,11 @@
     "membersTitle": "KePPTA Alliance members",
     "mpSupportTitle": "MP support",
     "mpSupportIntro": "Members of Parliament who support the No One Left Outside campaign.",
-    "mpSupporters": []
+    "mpSupporters": [],
+    "heroImage": "",
+    "heroImageAlt": "",
+    "mediaResourcesTitle": "Media resources",
+    "mediaResourcesIntro": "Further information and materials related to the campaign.",
+    "mediaResources": []
   }
 }
